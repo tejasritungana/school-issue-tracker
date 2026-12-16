@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>School Issue Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <h1>🏫 School Issue Tracker</h1>
+    <p>Report problems. Track fixes. Build a better school.</p>
+</header>
+
+<main class="container">
+
+    <section class="stats">
+        <div class="card"><h3>Total</h3><p id="total">0</p></div>
+        <div class="card"><h3>Reported</h3><p id="reported">0</p></div>
+        <div class="card"><h3>In Progress</h3><p id="progress">0</p></div>
+        <div class="card"><h3>Resolved</h3><p id="resolved">0</p></div>
+    </section>
+
+    <section class="box">
+        <h2>🔥 Problem Hotspots</h2>
+        <p id="hotspotSummary" class="summary"></p>
+        <div id="chart"></div>
+    </section>
+
+    <section class="box">
+        <h2>🚨 Report a Problem</h2>
+
+        <input type="text" id="titleInput" placeholder="What is the problem? (e.g. Broken bench)">
+
+        <select id="categoryInput">
+            <option value="">Select Category</option>
+            <option value="🪑 Broken Furniture">🪑 Broken Furniture</option>
+            <option value="💧 Water Issue">💧 Water Issue</option>
+            <option value="🧹 Cleanliness">🧹 Cleanliness</option>
+            <option value="💡 Electrical">💡 Electrical</option>
+            <option value="⚠️ Safety">⚠️ Safety</option>
+            <option value="📌 Other">📌 Other</option>
+        </select>
+
+        <select id="locationInput">
+            <option value="">Select Location</option>
+            <option value="Classroom">Classroom</option>
+            <option value="Toilet">Toilet</option>
+            <option value="Playground">Playground</option>
+            <option value="Library">Library</option>
+            <option value="Canteen">Canteen</option>
+            <option value="Corridor">Corridor</option>
+        </select>
+
+        <select id="priorityInput">
+            <option value="Low">Priority: Low</option>
+            <option value="Medium" selected>Priority: Medium</option>
+            <option value="High">Priority: High</option>
+        </select>
+
+        <input type="text" id="nameInput" placeholder="Your name / class (optional)">
+
+        <label class="photo-label" for="photoInput">📷 Add a photo (optional)</label>
+        <input type="file" id="photoInput" accept="image/*">
+        <img id="photoPreview" class="preview" alt="Photo preview">
+
+        <button id="addBtn">Submit Report</button>
+        <p id="message" class="message"></p>
+    </section>
+
+    <section class="box">
+        <h2>📋 All Reports</h2>
+
+        <div class="filters">
+            <button class="filter active" data-filter="All">All</button>
+            <button class="filter" data-filter="Reported">Reported</button>
+            <button class="filter" data-filter="In Progress">In Progress</button>
+            <button class="filter" data-filter="Resolved">Resolved</button>
+        </div>
+
+        <ul id="issueList"></ul>
+    </section>
+
+</main>
+
+<footer>
+    <p>🌟 A clean and safe school is everyone's responsibility.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
