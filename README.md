@@ -57,7 +57,3 @@ Open `index.html` in a browser. No installation is needed.
 - Shared database so every class sees the same list
 - Teacher login for changing status
 - Download report as CSV for the management
-
-## Team
-
-_[names]_
